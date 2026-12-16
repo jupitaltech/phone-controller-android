@@ -1,0 +1,5 @@
+{
+  "id": "init-0",
+  "cmd": "__none__",
+  "note": "Channel init marker. The app's parser deliberately ignores unknown commands, so this file is a harmless placeholder until Muse sends a real command."
+}

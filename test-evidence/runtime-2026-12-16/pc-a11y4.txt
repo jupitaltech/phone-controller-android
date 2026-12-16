@@ -1,0 +1,13 @@
+Total number of currently running services:0
+ACCESSIBILITY MANAGER (dumpsys accessibility)
+
+currentUserId=0
+User state[
+     attributes:{id=0, touchExplorationEnabled=false, serviceHandlesDoubleTap=false, requestMultiFingerGestures=false, requestTwoFingerPassthrough=false, displayMagnificationEnabled=false, autoclickEnabled=false, nonInteractiveUiTimeout=0, interactiveUiTimeout=0, installedServiceCount=1}
+     shortcut key:{}
+     button:{}
+     button target:{null}
+     Bound services:{}
+     Enabled services:{{com.jupitaltech.phonecontroller/com.jupitaltech.phonecontroller.PhoneAccessibilityService}}
+     Binding services:{}
+     Crashed services:{{com.jupitaltech.phonecontroller/com.jupitaltech.phonecontroller.PhoneAccessibilityService}}]

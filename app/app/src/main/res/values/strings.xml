@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Phone Controller</string>
+    <string name="accessibility_service_name">Phone Controller</string>
+    <string name="accessibility_service_description">Lets Phone Controller carry out commands you send through your own private channel: opening apps, pressing Home / Back / Recents, opening Quick Settings to tap the Bluetooth tile, and bringing Google Maps to the front. It does nothing on its own — it only acts when a command arrives from your channel.</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jupitaltech.phonecontroller.VolumeMathTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-15T00:18:47" hostname="DESKTOP-1PKQL8D" time="0.007">
+  <properties/>
+  <testcase name="percent to index midpoint rounds" classname="com.jupitaltech.phonecontroller.VolumeMathTest" time="0.006"/>
+  <testcase name="percent to index endpoints" classname="com.jupitaltech.phonecontroller.VolumeMathTest" time="0.0"/>
+  <testcase name="index to percent round trip" classname="com.jupitaltech.phonecontroller.VolumeMathTest" time="0.0"/>
+  <testcase name="percent clamps out of range" classname="com.jupitaltech.phonecontroller.VolumeMathTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

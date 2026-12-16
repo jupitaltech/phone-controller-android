@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.jupitaltech.phonecontroller.CommandParserTest" tests="15" skipped="0" failures="0" errors="0" timestamp="2026-12-15T00:18:47" hostname="DESKTOP-1PKQL8D" time="0.101">
+  <properties/>
+  <testcase name="bluetooth states parse" classname="com.jupitaltech.phonecontroller.CommandParserTest" time="0.087"/>
+  <testcase name="garbage is rejected" classname="com.jupitaltech.phonecontroller.CommandParserTest" time="0.0"/>
+  <testcase name="launch by package parses" classname="com.jupitaltech.phonecontroller.CommandParserTest" time="0.001"/>
+  <testcase name="global with unknown action is rejected" classname="com.jupitaltech.phonecontroller.CommandParserTest" time="0.0"/>
+  <testcase name="launch with no target is rejected" classname="com.jupitaltech.phonecontroller.CommandParserTest" time="0.0"/>
+  <testcase name="volume level out of range is rejected" classname="com.jupitaltech.phonecontroller.CommandParserTest" time="0.004"/>
+  <testcase name="bluetooth with bad state is rejected" classname="com.jupitaltech.phonecontroller.CommandParserTest" time="0.0"/>
+  <testcase name="volume with neither dir nor level is rejected" classname="com.jupitaltech.phonecontroller.CommandParserTest" time="0.0"/>
+  <testcase name="missing id is rejected" classname="com.jupitaltech.phonecontroller.CommandParserTest" time="0.001"/>
+  <testcase name="unknown command is rejected" classname="com.jupitaltech.phonecontroller.CommandParserTest" time="0.0"/>
+  <testcase name="navigate parses" classname="com.jupitaltech.phonecontroller.CommandParserTest" time="0.001"/>
+  <testcase name="volume up parses" classname="com.jupitaltech.phonecontroller.CommandParserTest" time="0.001"/>
+  <testcase name="global home parses" classname="com.jupitaltech.phonecontroller.CommandParserTest" time="0.002"/>
+  <testcase name="launch by app name parses" classname="com.jupitaltech.phonecontroller.CommandParserTest" time="0.0"/>
+  <testcase name="volume level parses and dir is optional" classname="com.jupitaltech.phonecontroller.CommandParserTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
